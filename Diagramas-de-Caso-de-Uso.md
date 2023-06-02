@@ -3,7 +3,7 @@
 ## Diagrama
 ![Diagrama de Casos de Uso](https://github.com/shawnkawabe/Sistema-de-Judocas/assets/59843897/d936e1f9-593e-4a70-9ac9-e9809e1d4d88)
 
-## Formulários de Casos de Uso
+## Especificação de Caso de Uso
 | Caso de Uso E1 - Adicionar Aluno                       |                      |
 |-------------------------------------------------------|----------------------|
 | **Descrição**                                         | Registra dados do aluno no sistema                   |
