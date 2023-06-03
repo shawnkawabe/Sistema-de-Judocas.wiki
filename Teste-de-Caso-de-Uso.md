@@ -1,14 +1,14 @@
 # Caso de Uso E1 - Adicionar Aluno
 ![image](https://github.com/shawnkawabe/Sistema-de-Judocas/assets/79292459/00edc93c-7e40-4462-b9eb-43664bdce83b)
 
-Tabela cenário
+## Tabela cenário
 Cenário | Fluxos
 -- | --
 1 | FP
 2 | FP - FA 6a
 3 | FP - FA 6b
 
-Tabela decisão
+## Tabela decisão
 | CENÁRIO          | 1   | 2   | 3   |
 |------------------|-----|-----|-----|
 | Dados obrigatórios | Sim | Sim | Não |
